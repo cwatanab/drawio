@@ -1897,7 +1897,7 @@ App.main = function main(callback, createUi)
 			
 			var configHandler = function(evt)
 			{
-				if (evt.source == op)
+				if (evt.source == op && EditorUi.isEmbedMessageOrigin(evt.origin))
 				{
 					try
 					{
